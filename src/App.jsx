@@ -16,7 +16,7 @@ function Header() {
 }
 
 function Hero() {
-  return <section className="hero" id="inicio"><div className="wrap hero-grid">
+  return <section className="hero" id="inicio" data-enter><div className="wrap hero-grid">
     <div className="hero-copy"><h1>Consulta médica em casa ou online</h1>
       <p className="hero-lead">Atendimento com escuta ativa e orientação clara, no domicílio ou por videochamada.</p>
       <p className="hero-fact">Duas modalidades de consulta: domiciliar e online.</p>
