@@ -1,7 +1,15 @@
-# Dr. Leonardo Valadão — Landing page
+# Dr. Leonardo Valadão — landing page
 
-Projeto recuperado a partir do arquivo de projeto fornecido e da última implantação preservada na Vercel (commit de referência `5eb81a8823ce686dfa4f056d7be15346c51084d3`).
+Recovered project and Taste Skill redesign.
 
-Stack original: React 19 + Vite 7 + Framer Motion.
+- Original stack: React 19 + Vite 7.
+- Current work: `taste/redesign`.
+- Production branch: `main`; do not merge or deploy without explicit approval.
+- Design plan and open inputs: [`.taste-skill/plan.md`](.taste-skill/plan.md).
+- Implementation and QA report: [`.taste-skill/report.md`](.taste-skill/report.md).
 
-O redesign será desenvolvido em branch separada. Não publicar nem promover para produção sem aprovação explícita.
+## Production blockers
+
+The contact form currently uses a non-production `.example` email destination. Replace it with a verified endpoint before publishing. The image paths currently point to the preserved Vercel deployment; copy the source assets into `public/assets` before retiring that deployment.
+
+No prices, schedule, clinic address, WhatsApp number, testimonials or additional clinical scope were invented.
